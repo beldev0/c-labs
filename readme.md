@@ -1,0 +1,1 @@
+Repository pour exercices de cours, decouverte du langage C et test avant de passer aux véritables projets.
