@@ -88,24 +88,24 @@ void InsertNode(polynomial *L, monom *node) {
 //     }
 // }
 
-// void printPolynom(polynomial *L) {
-//     monom *p;
-//     if (L->head == NULL) {
-//         printf("Le polynome est vide\n");
-//     } else {
-//         p = L->head;
-//         while (p != NULL) {
-//             if (p->coef > 0) {
-//                 printf("+%dX^%u ", p->coef, p->exp);
-//             } else {
-//                 printf("%dX^%u ", p->coef, p->exp);
-//             }
+void printPolynom(polynomial *L) {
+    monom *p;
+    if (L->head == NULL) {
+        printf("Le polynome est vide\n");
+    } else {
+        p = L->head;
+        while (p != NULL) {
+            if (p->coef > 0) {
+                printf("+%dX^%u ", p->coef, p->exp);
+            } else {
+                printf("%dX^%u ", p->coef, p->exp);
+            }
             
-//             p = p->msuiv;
-//         }
-//         printf("\n");
-//     }
-// }
+            p = p->msuiv;
+        }
+        printf("\n");
+    }
+}
 
 int main()
 {
