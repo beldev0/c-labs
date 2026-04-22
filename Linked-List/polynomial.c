@@ -21,43 +21,43 @@ void initPolynomial(polynomial *L) {
     L -> head = NULL;
 }
 
-// void InsertNode(polynomial *L, monom *node) {
-//     monom *p;
-//     monom *pp = NULL;
+void InsertNode(polynomial *L, monom *node) {
+    monom *p;
+    monom *pp = NULL;
 
-//     if (L -> head == NULL) {
-//         L -> head = node;
-//     } else {
-//         p = (L->head);
+    if (L -> head == NULL) {
+        L -> head = node;
+    } else {
+        p = (L->head);
 
-//         while (p != NULL) {
-//             printf("%d", p->exp);
-//             if (p->exp == node->exp) {
-//                 printf("Exposant déjà contenu dans le polynome");
-//                 return;
-//             } 
+        while (p != NULL) {
+            printf("%d", p->exp);
+            if (p->exp == node->exp) {
+                printf("Exposant déjà contenu dans le polynome");
+                return;
+            } 
 
-//             if (node->exp < p->exp) {
-//                 if (pp != NULL) {
-//                     node->msuiv = p;
-//                     pp->msuiv = node;
-//                 } else {
-//                     node->msuiv = p;
-//                     L->head = node;
-//                 }
-//                return;
-//             }
+            if (node->exp < p->exp) {
+                if (pp != NULL) {
+                    node->msuiv = p;
+                    pp->msuiv = node;
+                } else {
+                    node->msuiv = p;
+                    L->head = node;
+                }
+               return;
+            }
 
-//             pp = p;
-//             p = p->msuiv;
-//         }
+            pp = p;
+            p = p->msuiv;
+        }
 
-//         if (p == NULL) {
-//             pp->msuiv = node;
-//         }
+        if (p == NULL) {
+            pp->msuiv = node;
+        }
        
-//     }
-// } 
+    }
+} 
 
 // void deleteNode(polynomial *L, unsigned int exp) {
 //     monom * pp = NULL;
