@@ -59,34 +59,34 @@ void InsertNode(polynomial *L, monom *node) {
     }
 } 
 
-// void deleteNode(polynomial *L, unsigned int exp) {
-//     monom * pp = NULL;
-//     monom *p;
-//     if (L->head == NULL) {
-//         return;
-//     }
+void deleteNode(polynomial *L, unsigned int exp) {
+    monom * pp = NULL;
+    monom *p;
+    if (L->head == NULL) {
+        return;
+    }
 
-//     p = L->head;
-//     if(p->exp == exp) {
-//         L->head = p->msuiv;
-//         free(p);
-//         return;
-//     } else {
-//         while (p != NULL) 
-//         {
-//             if(p->exp == exp) {
-//                 pp->msuiv = p->msuiv;
-//                 free(p);
-//                 return;
-//             }
-//             pp = p;
-//             p  = p->msuiv;
-//         }
+    p = L->head;
+    if(p->exp == exp) {
+        L->head = p->msuiv;
+        free(p);
+        return;
+    } else {
+        while (p != NULL) 
+        {
+            if(p->exp == exp) {
+                pp->msuiv = p->msuiv;
+                free(p);
+                return;
+            }
+            pp = p;
+            p  = p->msuiv;
+        }
         
-//         printf("Non trouvé");
+        printf("Non trouvé");
         
-//     }
-// }
+    }
+}
 
 void printPolynom(polynomial *L) {
     monom *p;
